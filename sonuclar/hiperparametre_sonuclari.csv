@@ -1,0 +1,4 @@
+Model,En iyi parametreler,CV F1,Test Doğruluk,Duyarlılık,F1,ROC-AUC
+Destek Vektör Mak.,"{'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}",0.9674,0.9737,0.9286,0.963,0.9927
+Lojistik Regresyon,{'C': 1},0.964,0.9649,0.9286,0.9512,0.996
+Rastgele Orman,"{'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}",0.9553,0.9737,0.9286,0.963,0.995

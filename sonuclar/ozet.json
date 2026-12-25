@@ -1,0 +1,157 @@
+{
+  "gozlem": 569,
+  "ozellik": 30,
+  "eksik_deger": 0,
+  "benign": 357,
+  "malign": 212,
+  "egitim": 455,
+  "test": 114,
+  "pca_2_varyans": 0.6324320765155944,
+  "pca_95_bilesen": 10,
+  "hedef_kor_ilk5": {
+    "worst concave points": 0.7935660171412692,
+    "worst perimeter": 0.7829141371737585,
+    "mean concave points": 0.7766138400204347,
+    "worst radius": 0.7764537785950386,
+    "mean perimeter": 0.7426355297258322
+  },
+  "onem_ilk5": {
+    "worst perimeter": 0.143120944878672,
+    "worst area": 0.14244923759100855,
+    "worst concave points": 0.11297842918228065,
+    "mean concave points": 0.08866258755450804,
+    "worst radius": 0.0826489952106132
+  },
+  "modeller": [
+    {
+      "Model": "Destek Vektör Mak.",
+      "CV Doğruluk": 0.9714285714285713,
+      "CV Std": 0.00538349394018279,
+      "Test Doğruluk": 0.9736842105263158,
+      "Kesinlik": 1.0,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "ROC-AUC": 0.9947089947089947
+    },
+    {
+      "Model": "Rastgele Orman",
+      "CV Doğruluk": 0.964835164835165,
+      "CV Std": 0.014578570507056717,
+      "Test Doğruluk": 0.9736842105263158,
+      "Kesinlik": 1.0,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "ROC-AUC": 0.9928902116402116
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "CV Doğruluk": 0.9736263736263737,
+      "CV Std": 0.014906219743132443,
+      "Test Doğruluk": 0.9649122807017544,
+      "Kesinlik": 0.975,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9512195121951219,
+      "ROC-AUC": 0.996031746031746
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV Doğruluk": 0.9670329670329672,
+      "CV Std": 0.013900121583157732,
+      "Test Doğruluk": 0.9649122807017544,
+      "Kesinlik": 1.0,
+      "Duyarlılık": 0.9047619047619048,
+      "F1": 0.95,
+      "ROC-AUC": 0.9947089947089948
+    },
+    {
+      "Model": "K-En Yakın Komşu",
+      "CV Doğruluk": 0.964835164835165,
+      "CV Std": 0.01890620937811566,
+      "Test Doğruluk": 0.956140350877193,
+      "Kesinlik": 0.9743589743589743,
+      "Duyarlılık": 0.9047619047619048,
+      "F1": 0.9382716049382716,
+      "ROC-AUC": 0.982308201058201
+    },
+    {
+      "Model": "Karar Ağacı",
+      "CV Doğruluk": 0.923076923076923,
+      "CV Std": 0.032598674668552395,
+      "Test Doğruluk": 0.9298245614035088,
+      "Kesinlik": 0.9047619047619048,
+      "Duyarlılık": 0.9047619047619048,
+      "F1": 0.9047619047619048,
+      "ROC-AUC": 0.9246031746031745
+    },
+    {
+      "Model": "Naive Bayes",
+      "CV Doğruluk": 0.9384615384615385,
+      "CV Std": 0.025630557779539785,
+      "Test Doğruluk": 0.9210526315789473,
+      "Kesinlik": 0.9230769230769231,
+      "Duyarlılık": 0.8571428571428571,
+      "F1": 0.8888888888888888,
+      "ROC-AUC": 0.9890873015873015
+    }
+  ],
+  "ayarli_modeller": [
+    {
+      "Model": "Destek Vektör Mak.",
+      "En iyi parametreler": {
+        "C": 10,
+        "gamma": "scale",
+        "kernel": "rbf"
+      },
+      "CV F1": 0.9674103219883271,
+      "Test Doğruluk": 0.9736842105263158,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "ROC-AUC": 0.9927248677248677
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "En iyi parametreler": {
+        "C": 1
+      },
+      "CV F1": 0.9640480895915677,
+      "Test Doğruluk": 0.9649122807017544,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9512195121951219,
+      "ROC-AUC": 0.996031746031746
+    },
+    {
+      "Model": "Rastgele Orman",
+      "En iyi parametreler": {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "n_estimators": 100
+      },
+      "CV F1": 0.9552850541704228,
+      "Test Doğruluk": 0.9736842105263158,
+      "Duyarlılık": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "ROC-AUC": 0.9950396825396824
+    }
+  ],
+  "nihai_model": "Destek Vektör Mak.",
+  "karisiklik": {
+    "TN": 72,
+    "FP": 0,
+    "FN": 3,
+    "TP": 39
+  },
+  "nihai_dogruluk": 0.9736842105263158,
+  "nihai_duyarlilik": 0.9285714285714286,
+  "nihai_kesinlik": 1.0,
+  "nihai_f1": 0.9629629629629629,
+  "esik_analizi": {
+    "esik": 0.14072938702707394,
+    "dogruluk": 0.9385964912280702,
+    "duyarlilik": 0.9761904761904762,
+    "kesinlik": 0.8723404255319149,
+    "f1": 0.9213483146067416,
+    "FN": 1,
+    "FP": 6
+  },
+  "nihai_auc": 0.9927248677248677
+}

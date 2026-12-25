@@ -1,0 +1,76 @@
+
+======================================================================
+1. VERİYİ YÜKLEME VE TANIMA
+======================================================================
+Gözlem sayısı : 569
+Özellik sayısı: 30
+Eksik değer   : 0
+Tekrarlı satır: 0
+Sınıf dağılımı:
+tani
+Benign    357
+Malign    212
+   grafik kaydedildi: grafikler/01_sinif_dagilimi.png
+
+Tanı ile en yüksek korelasyonlu 5 özellik:
+worst concave points    0.794
+worst perimeter         0.783
+mean concave points     0.777
+worst radius            0.776
+mean perimeter          0.743
+   grafik kaydedildi: grafikler/02_korelasyon_isi_haritasi.png
+   grafik kaydedildi: grafikler/03_ayirt_edici_ozellikler.png
+
+======================================================================
+2. VERİ HAZIRLAMA
+======================================================================
+Eğitim: 455 örnek | Test: 114 örnek
+Ölçekleme (StandardScaler) Pipeline içinde yapılır -> veri sızıntısı önlenir.
+
+======================================================================
+3. BOYUT İNDİRGEME (PCA)
+======================================================================
+İlk 2 bileşen varyansın %63.2'ini açıklıyor.
+Varyansın %95'i için 10 bileşen yeterli (30 yerine).
+   grafik kaydedildi: grafikler/04_pca.png
+
+======================================================================
+4. MODELLEME - 7 ALGORİTMA, 5 KATLI ÇAPRAZ DOĞRULAMA
+======================================================================
+Lojistik Regresyon   CV=0.9736±0.0149  Test=0.9649  Duyarlılık=0.9286  AUC=0.9960
+K-En Yakın Komşu     CV=0.9648±0.0189  Test=0.9561  Duyarlılık=0.9048  AUC=0.9823
+Karar Ağacı          CV=0.9231±0.0326  Test=0.9298  Duyarlılık=0.9048  AUC=0.9246
+Rastgele Orman       CV=0.9648±0.0146  Test=0.9737  Duyarlılık=0.9286  AUC=0.9929
+Destek Vektör Mak.   CV=0.9714±0.0054  Test=0.9737  Duyarlılık=0.9286  AUC=0.9947
+Naive Bayes          CV=0.9385±0.0256  Test=0.9211  Duyarlılık=0.8571  AUC=0.9891
+Gradient Boosting    CV=0.9670±0.0139  Test=0.9649  Duyarlılık=0.9048  AUC=0.9947
+   grafik kaydedildi: grafikler/05_model_karsilastirma.png
+   grafik kaydedildi: grafikler/06_roc_egrileri.png
+
+======================================================================
+5. HİPERPARAMETRE OPTİMİZASYONU (GridSearchCV)
+======================================================================
+Destek Vektör Mak.   {'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}  CV-F1=0.9674  Test-F1=0.9630
+Lojistik Regresyon   {'C': 1}  CV-F1=0.9640  Test-F1=0.9512
+Rastgele Orman       {'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 100}  CV-F1=0.9553  Test-F1=0.9630
+
+Seçilen nihai model (en yüksek CV-F1): Destek Vektör Mak.
+   grafik kaydedildi: grafikler/07_karisiklik_matrisi.png
+
+======================================================================
+5b. KARAR EŞİĞİ ANALİZİ (kaçırılan tümörleri azaltmak)
+======================================================================
+Seçilen eşik: 0.141 (eğitim CV'de duyarlılık >= %98)
+Test -> duyarlılık %97.6, kesinlik %87.2, kaçırılan malign: 1, gereksiz alarm: 6
+   grafik kaydedildi: grafikler/09_esik_analizi.png
+   grafik kaydedildi: grafikler/08_ozellik_onemleri.png
+
+======================================================================
+6. ÖZET
+======================================================================
+Nihai model : Destek Vektör Mak.
+Doğruluk    : %97.37
+Duyarlılık  : %92.86  (kaçırılan malign tümör: 3)
+F1 / AUC    : 0.9630 / 0.9927
+
+Tüm çıktılar 'grafikler/' ve 'sonuclar/' klasörlerine kaydedildi.

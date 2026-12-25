@@ -1,0 +1,31 @@
+,onem
+worst perimeter,0.1431
+worst area,0.1424
+worst concave points,0.113
+mean concave points,0.0887
+worst radius,0.0826
+mean radius,0.061
+mean perimeter,0.0529
+mean area,0.0438
+mean concavity,0.0398
+area error,0.0322
+worst concavity,0.0316
+mean compactness,0.0173
+worst texture,0.0171
+worst compactness,0.0157
+worst smoothness,0.014
+worst symmetry,0.0139
+mean texture,0.0136
+radius error,0.0134
+perimeter error,0.0098
+concavity error,0.0076
+mean smoothness,0.006
+worst fractal dimension,0.006
+fractal dimension error,0.0055
+mean symmetry,0.0048
+compactness error,0.0047
+texture error,0.0047
+concave points error,0.004
+mean fractal dimension,0.0039
+smoothness error,0.0036
+symmetry error,0.0031

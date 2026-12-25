@@ -1,0 +1,31 @@
+,korelasyon
+worst concave points,0.7936
+worst perimeter,0.7829
+mean concave points,0.7766
+worst radius,0.7765
+mean perimeter,0.7426
+worst area,0.7338
+mean radius,0.73
+mean area,0.709
+mean concavity,0.6964
+worst concavity,0.6596
+mean compactness,0.5965
+worst compactness,0.591
+radius error,0.5671
+perimeter error,0.5561
+area error,0.5482
+worst texture,0.4569
+worst smoothness,0.4215
+worst symmetry,0.4163
+mean texture,0.4152
+concave points error,0.408
+mean smoothness,0.3586
+mean symmetry,0.3305
+worst fractal dimension,0.3239
+compactness error,0.293
+concavity error,0.2537
+fractal dimension error,0.078
+symmetry error,-0.0065
+texture error,-0.0083
+mean fractal dimension,-0.0128
+smoothness error,-0.067
